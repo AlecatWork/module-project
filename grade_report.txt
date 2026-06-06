@@ -1,0 +1,20 @@
+
+ --- Summary ---Total students: 15
+Class average: 79.4
+Highest average: 95.2
+Lowest average: 58.2
+
+Grade Distribution:
+ A: 3
+ B: 4
+ C: 5
+ D: 2
+ F: 1
+
+
+ Top 5 students:
+ Eve Williams    95.2   (A)
+ Noah Garcia     93.0   (A)
+ Alice Johnson   91.5   (A)
+ Jack Taylor     89.0   (B)
+ Grace Lee       86.8   (B)
